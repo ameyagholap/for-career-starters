@@ -4,7 +4,7 @@
 
 **Subtitle:** How far technology has brought us, where AI really stands today, and how to think clearly about what comes next
 
-**Status:** landing page built. Chapters and lessons are still being discussed.
+**Status:** landing page, About Ameya and the first two lessons are built. Further chapters and lessons are still being discussed.
 
 ## Purpose
 
@@ -26,13 +26,33 @@ The deck must help the reader:
 
 - Skills matter. So does the ability to acquire skills.
 - Train your own brain to learn quickly and put what you learn into practice.
+- Staying true to your skills is always rewarding. Discover early what you are great at and what comes naturally.
+- If your skills aren't obvious, find them by doing: short internships across many fields, travel, deep conversations with new people, and bold risks while young. Then form opinions from your own observations.
+- Skill alone does not guarantee success. Place, timing and spotting gaps to fill matter too.
+- If you can't find your passion, develop it.
+- You don't need a doctorate in everything, but study deep enough to form an informed view. Enjoying learning makes each new skill easier.
+- Don't chase trends out of FOMO because someone else succeeded. That is survivorship bias, and it is a trap. It distracts more as you age.
 - Understand the fundamentals of how AI and neural networks work, even if not deeply, before using applications that have AI under the hood.
+- Serve people. You don't need to follow any political or economic philosophy. Solving people's needs is the goal; money is only the outcome.
+
+Present these as Ameya's opinions, drawn from work experience and possibly wrong. Keep them separate from what research shows, and don't say research proves more than it does. Link to the original study, not to copies or summaries of it.
 
 More of Ameya's opinions will come as the content is built. Ask for them; don't invent them.
 
 ## Structure
 
 Chapters contain lessons. One lesson is one page.
+
+### Agreed chapters and lessons
+
+**How far we have come**
+
+1. **How Humans Evolved** (`lessons/how-humans-evolved.html`): a vertical, text-only timeline of milestones grouped into eras of different sizes. Each entry has a date, a title and a few short sentences: what happened, how life changed, what people learned or fixed.
+   - Theme: humans learn, build, rectify and adapt, to live longer, live better and feel fulfilled.
+   - Progress was not a straight line. Show the mistakes and how people responded.
+   - One free video or article per era. Claude suggests, Ameya reviews.
+   - The closing section is the key takeaway, including a life of purpose.
+2. **Faster Every Decade** (`lessons/faster-every-decade.html`): a graph showing that each decade from the 1940s to the 2010s added more than the one before. It measures growth in yearly world output, and says what the number leaves out.
 
 ### The plan
 
@@ -109,4 +129,4 @@ Preachy is acceptable, but it must stay hopeful and give clear guidance.
 ## Open questions
 
 - Capability matrix: which segments and which capabilities.
-- Chapters and lessons: under discussion. Do not build from the outline above until it is agreed.
+- Remaining chapters and lessons: under discussion. Do not build from the outline above until it is agreed.

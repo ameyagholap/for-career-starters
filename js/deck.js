@@ -2,7 +2,7 @@
   The one place that holds the order of the deck.
 
   To add a lesson: create its HTML page in lessons/, then add one line here.
-  The menu, arrow keys and swipes all follow this list.
+  The menu, arrow keys, swipes and Previous/Next links all follow this list.
 
   Example chapter:
   {
@@ -15,8 +15,20 @@
 (function () {
   'use strict';
 
-  var COVER = { title: 'Welcome', file: 'index.html' };
-  var CHAPTERS = [];
+  // Pages that come before the first chapter.
+  var INTRO = [
+    { title: 'Welcome', file: 'index.html' },
+    { title: 'About Ameya', file: 'about.html' }
+  ];
+  var CHAPTERS = [
+    {
+      title: 'How far we have come',
+      lessons: [
+        { title: 'How Humans Evolved', file: 'lessons/how-humans-evolved.html' },
+        { title: 'Faster Every Decade', file: 'lessons/faster-every-decade.html' }
+      ]
+    }
+  ];
 
   // This script lives in js/, so the deck's root is one level up.
   var ROOT = new URL('../', document.currentScript.src);
@@ -27,7 +39,7 @@
 
   var pages = CHAPTERS.reduce(function (all, chapter) {
     return all.concat(chapter.lessons);
-  }, [COVER]);
+  }, INTRO);
 
   // "/" and "/index.html" are the same page.
   var here = (location.origin === 'null' ? 'file://' : location.origin) +
@@ -60,7 +72,9 @@
 
   var menu = el('nav', { id: 'menu', class: 'menu', 'aria-label': 'Chapters and lessons' });
   menu.appendChild(el('p', { class: 'menu-title' }, 'Future-Proof'));
-  menu.appendChild(menuLink(COVER));
+  INTRO.forEach(function (page) {
+    menu.appendChild(menuLink(page));
+  });
 
   CHAPTERS.forEach(function (chapter, index) {
     menu.appendChild(el('h2', {}, (index + 1) + '. ' + chapter.title));
@@ -100,6 +114,22 @@
   if (active) {
     menu.scrollTop = active.offsetTop - menu.clientHeight / 2;
   }
+
+  /* ---------- Previous and Next links ---------- */
+
+  function pagerLink(step, label, rel) {
+    var page = current === -1 ? undefined : pages[current + step];
+    if (!page) return;
+    var link = el('a', { href: urlOf(page), rel: rel, class: 'pager-' + rel });
+    link.appendChild(el('span', { class: 'pager-label' }, label));
+    link.appendChild(el('span', { class: 'pager-title' }, page.title));
+    pager.appendChild(link);
+  }
+
+  var pager = el('nav', { class: 'pager', 'aria-label': 'Previous and next page' });
+  pagerLink(-1, 'Previous', 'prev');
+  pagerLink(1, 'Next', 'next');
+  document.querySelector('main').appendChild(pager);
 
   /* ---------- Arrow keys ---------- */
 
