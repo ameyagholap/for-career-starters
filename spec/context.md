@@ -4,7 +4,7 @@
 
 **Subtitle:** How far technology has brought us, where AI really stands today, and how to think clearly about what comes next
 
-**Status:** landing page, About Ameya, Chapter 1 (five lessons), Chapter 2 (ten lessons), Chapter 3 (nine lessons), Chapter 4 (eight lessons), Chapter 5 (seven lessons) and the closing page are built. Further chapters and lessons are still being discussed.
+**Status:** landing page, About Ameya, Chapter 1 (five lessons), Chapter 2 (ten lessons), Chapter 3 (ten lessons), Chapter 4 (nine lessons), Chapter 5 (eight lessons) and the closing page are built. Further chapters and lessons are still being discussed.
 
 ## Purpose
 
@@ -52,11 +52,11 @@ Chapters contain lessons. One lesson is one page.
    - Progress was not a straight line. Show the mistakes and how people responded.
    - One free video or article per era. Claude suggests, Ameya reviews.
    - The closing section is the key takeaway, including a life of purpose.
-2. **Faster Every Decade** (`lessons/faster-every-decade.html`): a graph showing that each decade from the 1940s to the 2010s added more than the one before. It measures growth in yearly world output, and says what the number leaves out.
-3. **Role of STEM** (`lessons/role-of-stem.html`): the same timeline view, only for the years that mattered to STEM, with achievements and some failures. Each entry names the parts of STEM that led it.
+2. **Role of STEM** (`lessons/role-of-stem.html`): the same timeline view, only for the years that mattered to STEM, with achievements and some failures. Each entry names the parts of STEM that led it.
    - Non-STEM work shapes culture and how societies thrive. STEM opens new possibilities for collective growth. Respect both.
    - Show how the four parts aid each other, and why deep study in each one matters.
-4. **Role of Technology** (`lessons/role-of-technology.html`): the same view, only for technology and computing. It introduces the age of AI and AI becoming accessible to the general public. It only says how computers became easier for more people to use. The history of AI itself is told once, in How AI Came to Be. It ends by looking back at the whole journey, which leads into Key Takeaways.
+3. **Role of Technology** (`lessons/role-of-technology.html`): the same view, only for technology and computing. It introduces the age of AI and AI becoming accessible to the general public. It only says how computers became easier for more people to use. The history of AI itself is told once, in How AI Came to Be. It ends by asking how fast it all went, which leads into Faster Every Decade.
+4. **Faster Every Decade** (`lessons/faster-every-decade.html`): a graph showing that each decade from the 1940s to the 2010s added more than the one before. It measures growth in yearly world output, and says what the number leaves out.
 5. **Key Takeaways** (`lessons/key-takeaways-how-far-we-have-come.html`): why this journey matters, the common themes, and how AI may keep the themes but disrupt long-standing ways of working and living together. The tone is immersive and revealing. It closes with one small action, then leads into Chapter 2 through the story of using fire before learning to make it.
 
 **Understanding AI** (Chapter 2)
@@ -69,8 +69,8 @@ This chapter is free of all opinions. It only conveys information that helps rea
 4. **Inside a Neural Network** (`lessons/inside-a-neural-network.html`)
 5. **How AI Chat Works** (`lessons/how-ai-chat-works.html`)
 6. **AI Inferencing** (`lessons/ai-inferencing.html`): why it feels like AI is thinking, how agents such as Claude Code and Meta Muse decide what to do, and how this differs from a brain.
-7. **Role of Hardware** (`lessons/role-of-hardware.html`)
-8. **Why AI Makes Mistakes** (`lessons/why-ai-makes-mistakes.html`)
+7. **Why AI Makes Mistakes** (`lessons/why-ai-makes-mistakes.html`)
+8. **Role of Hardware** (`lessons/role-of-hardware.html`)
 9. **Where AI Is Used Today** (`lessons/where-ai-is-used-today.html`)
 10. **Key Takeaways** (`lessons/key-takeaways-understanding-ai.html`)
 
@@ -83,13 +83,14 @@ Opinions are welcome here. Keep the tone hopeful, but say plainly where jobs are
 
 1. **Language** (`lessons/language.html`)
 2. **Knowledge** (`lessons/knowledge.html`)
-3. **Programming** (`lessons/programming.html`)
-4. **Legal** (`lessons/legal.html`)
-5. **Pharma** (`lessons/pharma.html`)
-6. **Agriculture** (`lessons/agriculture.html`)
-7. **Finance** (`lessons/finance.html`)
-8. **Investing** (`lessons/investing.html`)
-9. **Media & Entertainment** (`lessons/media-and-entertainment.html`): AI has nearly solved going from idea to creation; distribution remains. AI cannot perform, so live shows keep their value, but far fewer people may be needed behind the screen. Closes the chapter and leads into Chapter 4.
+3. **Media & Entertainment** (`lessons/media-and-entertainment.html`): AI has nearly solved going from idea to creation; distribution remains. AI cannot perform, so live shows keep their value, but far fewer people may be needed behind the screen.
+4. **Programming** (`lessons/programming.html`)
+5. **Legal** (`lessons/legal.html`)
+6. **Finance** (`lessons/finance.html`)
+7. **Investing** (`lessons/investing.html`)
+8. **Agriculture** (`lessons/agriculture.html`)
+9. **Pharma** (`lessons/pharma.html`)
+10. **Key Takeaways** (`lessons/key-takeaways-building-opinions-on-ai.html`): the nine fields side by side, what they share, what is uncertain, and three questions for any job. Leads into Chapter 4.
 
 **Why Experts Are Losing Hope with AI** (Chapter 4)
 
@@ -98,11 +99,12 @@ Explains the fears fairly, always with "The other side". Present Destruction of 
 1. **Increasing Capability of Frontier Models** (`lessons/frontier-models.html`): how fast models from Anthropic, OpenAI and Google improve, and what each company says it is aiming for.
 2. **Lack of Regulation** (`lessons/lack-of-regulation.html`): what rules for AI could ask, where they stand in each part of the world, and why they come slowly.
 3. **Encryption at Risk** (`lessons/encryption-at-risk.html`): encryption, quantum computers and post-quantum security. AI found a theoretical attack on the maths behind ML-KEM and ML-DSA. It did not break them, and the page must keep saying so unless that changes.
-4. **Lack of Control** (`lessons/lack-of-control.html`)
+4. **Lack of Control** (`lessons/lack-of-control.html`): the black box, the boat race, and the full story of the OpenAI agents of July 2026. Lack of Regulation only mentions the agents and points here.
 5. **Lack of Privacy** (`lessons/lack-of-privacy.html`): how frontier models are trained on almost everything people make public, and on chats unless people say no. Do not claim that private messages are used; companies say they are not. Treat all companies alike, Anthropic included. Company settings change often, so tell readers to check.
 6. **Lack of Impact Analysis** (`lessons/lack-of-impact-analysis.html`)
-7. **Destruction of Wealth** (`lessons/destruction-of-wealth.html`)
-8. **Doomsday** (`lessons/doomsday.html`)
+7. **Destruction of Wealth** (`lessons/destruction-of-wealth.html`): explains interest and inflation through one example, 100 dollars and a loaf of bread, then uses the same bread to show falling prices.
+8. **Doomsday** (`lessons/doomsday.html`): plenty, then loss of control. The danger is an AI that chases a slightly wrong goal, not one that hates people. Builds on the boat race and the agents from Lack of Control.
+9. **Key Takeaways** (`lessons/key-takeaways-why-experts-are-losing-hope.html`): separates what is happening now from what is only a theory, so the chapter does not end on fear. Keep it calm.
 
 **So, What Next?** (Chapter 5)
 
@@ -115,6 +117,7 @@ Answers the fears of Chapter 4 with hope that is earned. Returns to the theme of
 5. **Learning Quickly** (`lessons/learning-quickly.html`): Ameya's core belief, with what research says works, learning by making, and using AI without letting it do the learning. Keep his beliefs and the research apart.
 6. **What to Look Out For** (`lessons/what-to-look-out-for.html`): signs to watch, and examples of work in plain sight. Examples only, never a recommendation.
 7. **Humans to Save Humans** (`lessons/humans-to-save-humans.html`): why a full shutdown or a full handover is unlikely, and the hard problems worth using AI for.
+8. **Key Takeaways** (`lessons/key-takeaways-so-what-next.html`): brings back Ameya's beliefs from About (find skills by doing, trends, gaps, serving people), now that readers have a reason to care. Names what could make the plan fail.
 
 **A Self Reflection** (`lessons/a-self-reflection.html`)
 
@@ -180,6 +183,9 @@ Preachy is acceptable, but it must stay hopeful and give clear guidance.
 
 ## Content rules
 
+- Lessons must make sense without opening any link. The landing page tells readers to skip the links on a first reading.
+- The landing page gives Ameya's email address for questions and feedback. No other personal contact details go on the site.
+- Every chapter ends with a Key Takeaways lesson.
 - Ameya is the only author. Never write "we" or "our" for whoever made the deck; write "Ameya" or speak to "you". "We" is fine when it means all people.
 - Name the companies behind a milestone, on a "Companies" line, so readers can relate to it. Add one only where a company really took part. Older milestones, laws and pure science often have none. Include companies that did harm or failed, not just the winners.
 - Cloud and edge computing are milestones in both chapters.

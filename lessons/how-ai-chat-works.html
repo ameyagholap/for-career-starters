@@ -34,6 +34,21 @@
     </section>
 
     <section class="section">
+      <h2>Why guessing well is hard</h2>
+      <p>"Guess the next word" sounds simple. The keyboard on your phone does it too. But a keyboard looks at only a few words, and is often wrong. Try to guess well every time, on any text in the world, and you need much more. Look at these.</p>
+      <ul class="takeaways">
+        <li><strong>"The keys to the old house ... on the table."</strong> Is it "is" or "are"? You need <strong>grammar</strong>. The word depends on "keys", not on "house".</li>
+        <li><strong>"The capital of Japan is ..."</strong> You need a <strong>fact</strong>.</li>
+        <li><strong>"Maya put the ball in the red box. Then Sam moved it to the blue box. The ball is now in the ..."</strong> You need to <strong>keep track</strong> of what happened.</li>
+        <li><strong>"A pen costs 2 dollars. Four pens cost ..."</strong> You need to <strong>work something out</strong>.</li>
+      </ul>
+      <p>In training, the model sees an enormous number of examples like these. Each time it guesses badly, its numbers change a little. It cannot store every sentence in the world, because there are far too many. So the numbers that work best are those that catch the patterns behind the sentences: how grammar works, which facts go together, how one step follows another. Nobody puts these in by hand. They form because they make the guesses better.</p>
+      <p>Researchers tested this idea with a board game called Othello. They trained a small model on nothing but lists of moves. It never saw a board, and nobody told it the rules. Its only task was to guess the next move. When they looked inside, they found that it had built something like a map of the board. When they changed that map, its guesses changed too.</p>
+      <p>This is why a tool that "only" guesses the next word can explain a poem or fix a program. It is also why it can fail. A pattern is not the same as a checked fact. And experts still do not agree on whether this should be called understanding.</p>
+      <p class="learn-more"><a href="https://arxiv.org/abs/2210.13382">Read: A model that learned a map of a board game (research paper)</a></p>
+    </section>
+
+    <section class="section">
       <h2>Paying attention</h2>
       <p>Look at this sentence: "The bag did not fit in the car because it was too big." What was too big? You know it was the bag.</p>
       <p>To get this right, a model has to link the word "it" to "bag". The transformer, from 2017, is good at this. It compares the words in a text with each other and works out which ones matter most to each other. This is called attention.</p>

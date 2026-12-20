@@ -25,9 +25,9 @@
       title: 'How far we have come',
       lessons: [
         { title: 'How Humans Evolved', file: 'lessons/how-humans-evolved.html' },
-        { title: 'Faster Every Decade', file: 'lessons/faster-every-decade.html' },
         { title: 'Role of STEM', file: 'lessons/role-of-stem.html' },
         { title: 'Role of Technology', file: 'lessons/role-of-technology.html' },
+        { title: 'Faster Every Decade', file: 'lessons/faster-every-decade.html' },
         { title: 'Key Takeaways', file: 'lessons/key-takeaways-how-far-we-have-come.html' }
       ]
     },
@@ -40,8 +40,8 @@
         { title: 'Inside a Neural Network', file: 'lessons/inside-a-neural-network.html' },
         { title: 'How AI Chat Works', file: 'lessons/how-ai-chat-works.html' },
         { title: 'AI Inferencing', file: 'lessons/ai-inferencing.html' },
-        { title: 'Role of Hardware', file: 'lessons/role-of-hardware.html' },
         { title: 'Why AI Makes Mistakes', file: 'lessons/why-ai-makes-mistakes.html' },
+        { title: 'Role of Hardware', file: 'lessons/role-of-hardware.html' },
         { title: 'Where AI Is Used Today', file: 'lessons/where-ai-is-used-today.html' },
         { title: 'Key Takeaways', file: 'lessons/key-takeaways-understanding-ai.html' }
       ]
@@ -51,13 +51,14 @@
       lessons: [
         { title: 'Language', file: 'lessons/language.html' },
         { title: 'Knowledge', file: 'lessons/knowledge.html' },
+        { title: 'Media & Entertainment', file: 'lessons/media-and-entertainment.html' },
         { title: 'Programming', file: 'lessons/programming.html' },
         { title: 'Legal', file: 'lessons/legal.html' },
-        { title: 'Pharma', file: 'lessons/pharma.html' },
-        { title: 'Agriculture', file: 'lessons/agriculture.html' },
         { title: 'Finance', file: 'lessons/finance.html' },
         { title: 'Investing', file: 'lessons/investing.html' },
-        { title: 'Media & Entertainment', file: 'lessons/media-and-entertainment.html' }
+        { title: 'Agriculture', file: 'lessons/agriculture.html' },
+        { title: 'Pharma', file: 'lessons/pharma.html' },
+        { title: 'Key Takeaways', file: 'lessons/key-takeaways-building-opinions-on-ai.html' }
       ]
     },
     {
@@ -70,7 +71,8 @@
         { title: 'Lack of Privacy', file: 'lessons/lack-of-privacy.html' },
         { title: 'Lack of Impact Analysis', file: 'lessons/lack-of-impact-analysis.html' },
         { title: 'Destruction of Wealth', file: 'lessons/destruction-of-wealth.html' },
-        { title: 'Doomsday', file: 'lessons/doomsday.html' }
+        { title: 'Doomsday', file: 'lessons/doomsday.html' },
+        { title: 'Key Takeaways', file: 'lessons/key-takeaways-why-experts-are-losing-hope.html' }
       ]
     },
     {
@@ -82,7 +84,8 @@
         { title: 'Judgement', file: 'lessons/judgement.html' },
         { title: 'Learning Quickly', file: 'lessons/learning-quickly.html' },
         { title: 'What to Look Out For', file: 'lessons/what-to-look-out-for.html' },
-        { title: 'Humans to Save Humans', file: 'lessons/humans-to-save-humans.html' }
+        { title: 'Humans to Save Humans', file: 'lessons/humans-to-save-humans.html' },
+        { title: 'Key Takeaways', file: 'lessons/key-takeaways-so-what-next.html' }
       ]
     }
   ];

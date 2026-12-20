@@ -21,7 +21,20 @@
 
     <section class="section">
       <h2>It learned from uneven data</h2>
-      <p>A model learns from its examples. If some groups of people are missing from the examples, or were treated unfairly in them, the model can repeat that. This is called bias.</p>
+      <p>A model learns from its examples. If some groups of people are missing from the examples, or were treated unfairly in them, the model can repeat that. This is called <strong>bias</strong>.</p>
+      <h3>How unfair data becomes an unfair decision</h3>
+      <p>Here is a made-up example. A bank wants an AI to help decide who gets a loan.</p>
+      <ul class="takeaways">
+        <li><strong>The past was unfair.</strong> For years, workers at the bank said no more often to people from the north side of town, even when they could pay the money back.</li>
+        <li><strong>The past becomes the data.</strong> The bank trains a model on its old decisions. Each one is marked "yes" or "no". Nothing in the data says which of them were unfair.</li>
+        <li><strong>The model finds the pattern.</strong> It learns that "north side" often goes with "no". To the model, this is just a useful clue.</li>
+        <li><strong>A new person applies.</strong> Amina and Ben earn the same and have the same savings. Ben lives on the south side and gets a yes. Amina lives on the north side and gets a no.</li>
+        <li><strong>It goes round again.</strong> Amina's "no" is saved as one more example. The next model learns from that too.</li>
+      </ul>
+      <p>Nobody typed in a rule against the north side. Nobody may even know that it is there. And because a computer gave the answer, it can look fair.</p>
+      <p>Taking the address out of the data may not be enough. The name of a school or a shop can give the same clue. This is why people test a model by comparing its results for different groups.</p>
+      <h3>When people are missing</h3>
+      <p>Data can also be unfair by what it leaves out. If most of the photos show people with lighter skin, the model gets less practice with darker skin, and makes more mistakes there. Both kinds of problem have happened. You can see them in the real cases below.</p>
     </section>
 
     <section class="section">
@@ -40,7 +53,8 @@
       <p>A study tested three programs that guess if a face is a man or a woman. For men with lighter skin, they were wrong less than 1 time in 100. For women with darker skin, the worst of the three was wrong about 35 times in 100.</p>
       <p class="learn-more"><a href="https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212">Read: Study finds gender and skin-type bias (MIT News)</a></p>
       <h3>Until 2018: Job applications</h3>
-      <p>Amazon used a test program to rank people who applied for jobs. It had learned from the records of earlier applicants. Engineers found that it gave women lower scores.</p>
+      <p>Amazon built a test program to rank people who applied for jobs. It had learned from ten years of earlier applications, and most of those came from men. The news agency Reuters reported that it gave a lower score when it saw the word "women's", as in "women's chess club captain". Engineers fixed that word, but could not be sure that the program would not find another unfair clue. The project was closed. Amazon said that its recruiters never used the tool to judge people.</p>
+      <p class="learn-more"><a href="https://www.irishtimes.com/business/technology/amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women-1.3658651">Read: Amazon closes a hiring tool that was unfair to women (Reuters, in The Irish Times)</a></p>
       <h3>2023: Court papers</h3>
       <p>In New York, lawyers used ChatGPT to help write a court paper. It listed earlier court cases that did not exist. The judge fined them 5,000 dollars.</p>
       <h3>2024: A wrong answer</h3>
