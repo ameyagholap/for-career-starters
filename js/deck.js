@@ -30,6 +30,20 @@
         { title: 'Role of Technology', file: 'lessons/role-of-technology.html' },
         { title: 'Key Takeaways', file: 'lessons/key-takeaways-how-far-we-have-come.html' }
       ]
+    },
+    {
+      title: 'Understanding AI',
+      lessons: [
+        { title: 'What AI Is', file: 'lessons/what-ai-is.html' },
+        { title: 'How AI Came to Be', file: 'lessons/how-ai-came-to-be.html' },
+        { title: 'How Machines Learn', file: 'lessons/how-machines-learn.html' },
+        { title: 'Inside a Neural Network', file: 'lessons/inside-a-neural-network.html' },
+        { title: 'How AI Chat Works', file: 'lessons/how-ai-chat-works.html' },
+        { title: 'Role of Hardware', file: 'lessons/role-of-hardware.html' },
+        { title: 'Why AI Makes Mistakes', file: 'lessons/why-ai-makes-mistakes.html' },
+        { title: 'Where AI Is Used Today', file: 'lessons/where-ai-is-used-today.html' },
+        { title: 'Key Takeaways', file: 'lessons/key-takeaways-understanding-ai.html' }
+      ]
     }
   ];
 

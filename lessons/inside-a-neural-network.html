@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inside a Neural Network | Future-Proof</title>
+  <meta name="description" content="What a neural network is made of and how it learns, explained without maths.">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/deck.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1 class="page-title">Inside a Neural Network</h1>
+    <p class="lead">A neural network is a large number of tiny steps, joined together.</p>
+
+    <section class="section">
+      <h2>Where the name comes from</h2>
+      <p>Your brain has billions of cells called neurons. They pass signals to each other. A neural network is loosely based on this idea. But it is not a brain. It is maths, done by a computer.</p>
+    </section>
+
+    <section class="section">
+      <h2>What it is made of</h2>
+      <ul class="takeaways">
+        <li><strong>Small units.</strong> Each one takes in some numbers, does a simple sum, and passes on a new number.</li>
+        <li><strong>Connections.</strong> These join the units. Each connection has a number that says how strong it is. These numbers are called weights.</li>
+        <li><strong>Layers.</strong> The units sit in rows. The first row takes in the data. The last row gives the answer. The rows between them do the rest of the work.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>How it sees a photo</h2>
+      <p>To a computer, a photo is a grid of tiny dots. Each dot is stored as numbers that give its colour.</p>
+      <p>The first layers often pick up simple things, such as edges and lines. Later layers put these together into shapes, such as an eye or an ear. The last layer gives a score to each possible answer. It might say: cat 92%, dog 6%, rabbit 2%.</p>
+      <p>Nobody tells the network to look for ears. It works this out while it learns.</p>
+    </section>
+
+    <section class="section">
+      <h2>How it learns</h2>
+      <p>Think of each weight as a small dial. A big network has billions of dials. At first, they are all set by chance, so the answers are nonsense.</p>
+      <p>After a guess, the computer works out which way to turn each dial to make the mistake a little smaller. Then it turns them by a tiny amount. After a very large number of turns, the answers get better.</p>
+    </section>
+
+    <section class="section">
+      <h2>How big networks have grown</h2>
+      <p>The numbers that a model learns are called parameters. Most of them are weights. Here is how many some well-known models had.</p>
+      <ul class="takeaways">
+        <li><strong>AlexNet, 2012:</strong> 60 million</li>
+        <li><strong>GPT-1, 2018:</strong> 117 million</li>
+        <li><strong>GPT-2, 2019:</strong> 1.5 billion</li>
+        <li><strong>GPT-3, 2020:</strong> 175 billion</li>
+      </ul>
+      <p>Some companies no longer say how big their newest models are.</p>
+    </section>
+
+    <section class="section">
+      <h2>What is still hard to explain</h2>
+      <p>The people who build a neural network can see every number inside it. But it is often hard to say why it gave a certain answer. There are too many numbers working together. Scientists are working on ways to understand this better.</p>
+      <p class="learn-more"><a href="https://www.youtube.com/watch?v=aircAruvnKk">Watch: But what is a neural network? (3Blue1Brown)</a></p>
+      <p class="learn-more"><a href="https://www.youtube.com/watch?v=IHZwWFHWa-w">Watch: Gradient descent, how neural networks learn (3Blue1Brown)</a></p>
+    </section>
+  </main>
+</body>
+</html>

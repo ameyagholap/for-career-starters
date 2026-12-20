@@ -4,7 +4,7 @@
 
 **Subtitle:** How far technology has brought us, where AI really stands today, and how to think clearly about what comes next
 
-**Status:** landing page, About Ameya and Chapter 1 (five lessons) are built. Further chapters and lessons are still being discussed.
+**Status:** landing page, About Ameya and Chapter 1 (five lessons) and Chapter 2 (nine lessons) are built. Further chapters and lessons are still being discussed.
 
 ## Purpose
 
@@ -59,12 +59,28 @@ Chapters contain lessons. One lesson is one page.
 4. **Role of Technology** (`lessons/role-of-technology.html`): the same view, only for technology and computing. It introduces the age of AI and AI becoming accessible to the general public. It ends by looking back at the whole journey, which leads into Key Takeaways.
 5. **Key Takeaways** (`lessons/key-takeaways-how-far-we-have-come.html`): why this journey matters, the common themes, and how AI may keep the themes but disrupt long-standing ways of working and living together. The tone is immersive and revealing. It closes with one small action, then leads into Chapter 2 through the story of using fire before learning to make it.
 
-**Understanding AI** (Chapter 2): agreed as the next chapter. Lessons not yet agreed.
+**Understanding AI** (Chapter 2)
+
+This chapter is free of all opinions. It only conveys information that helps readers understand AI and how it came to be. Leave out beliefs, advice, predictions and calls to action. Where experts disagree or something is not known, say so.
+
+1. **What AI Is** (`lessons/what-ai-is.html`)
+2. **How AI Came to Be** (`lessons/how-ai-came-to-be.html`)
+3. **How Machines Learn** (`lessons/how-machines-learn.html`)
+4. **Inside a Neural Network** (`lessons/inside-a-neural-network.html`)
+5. **How AI Chat Works** (`lessons/how-ai-chat-works.html`)
+6. **Role of Hardware** (`lessons/role-of-hardware.html`)
+7. **Why AI Makes Mistakes** (`lessons/why-ai-makes-mistakes.html`)
+8. **Where AI Is Used Today** (`lessons/where-ai-is-used-today.html`)
+9. **Key Takeaways** (`lessons/key-takeaways-understanding-ai.html`)
+
+- Role of Hardware explains how chips, data centres, cables and phones made it possible to bring AI to the general public.
+- Where AI Is Used Today uses Eurostat figures to show uneven use. They fit Ameya's view that AI has barely reached construction and transport, but they count companies, not workers.
 
 ### The plan
 
 - One plan for everyone. Do not split readers into groups or tracks.
 - Build towards it through the deck: each chapter closes with one small decision or action, and the last chapter gathers them.
+- Chapter 2 has no closing action, because it carries no advice.
 - It must survive being wrong: a direction, a few lasting skills, and a review every six months.
 - Disclose the variables that could cause the plan to fail.
 - The plan's content is not final. Ameya and Claude will work through it together.
