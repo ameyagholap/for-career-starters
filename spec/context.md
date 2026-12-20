@@ -134,6 +134,8 @@ Preachy is acceptable, but it must stay hopeful and give clear guidance.
 
 ## Content rules
 
+- Name the companies behind a milestone, on a "Companies" line, so readers can relate to it. Add one only where a company really took part. Older milestones, laws and pure science often have none. Include companies that did harm or failed, not just the winners.
+- Cloud and edge computing are milestones in both chapters.
 - Write so a 10-year-old can read and understand it: short sentences, everyday words. The topics and examples still suit ages 16 to 21.
 - Mention the complex parts, but don't explain them in depth. Link to free, public, easy-to-follow references for readers who want more, mainly YouTube videos, plus white papers. Check every link before adding it.
 - Used two ways: read alone on a personal device, and presented live.

@@ -288,6 +288,12 @@ main a {
   font-size: 0.875em;
 }
 
+.timeline .companies {
+  margin-top: 0.375rem;
+  color: var(--ink-soft);
+  font-size: 0.875em;
+}
+
 .section .learn-more { margin-top: 1.5rem; }
 
 /* ---------- Bar graph (a table, so every number can be read) ---------- */
