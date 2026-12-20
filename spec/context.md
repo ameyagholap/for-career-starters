@@ -1,0 +1,112 @@
+# Context
+
+**Title:** Future-Proof: Understanding Technology, AI and the Future of Work
+
+**Subtitle:** How far technology has brought us, where AI really stands today, and how to think clearly about what comes next
+
+**Status:** landing page built. Chapters and lessons are still being discussed.
+
+## Purpose
+
+Help people aged 16 to 21 form a worldview on the past, present and future of technology, and on how it affects the occupations people work in. That worldview should help them make their own hard decisions about education, employability, career longevity or starting a business.
+
+This is not a career guidance plan. The deck never tells readers which career to choose. It gives them what they need to know to decide for themselves.
+
+**The outcome that matters most:** the reader finishes hopeful and with a clear plan. Test every chapter against this.
+
+The deck must help the reader:
+
+1. Understand how far technology has come.
+2. See how it has enabled humankind to advance and evolve over the years.
+3. Know where AI stands today.
+4. Know what AI promises.
+5. Hold an informed view on the current state of AI and what lies ahead.
+
+## Backbone: what Ameya believes
+
+- Skills matter. So does the ability to acquire skills.
+- Train your own brain to learn quickly and put what you learn into practice.
+- Understand the fundamentals of how AI and neural networks work, even if not deeply, before using applications that have AI under the hood.
+
+More of Ameya's opinions will come as the content is built. Ask for them; don't invent them.
+
+## Structure
+
+Chapters contain lessons. One lesson is one page.
+
+### The plan
+
+- One plan for everyone. Do not split readers into groups or tracks.
+- Build towards it through the deck: each chapter closes with one small decision or action, and the last chapter gathers them.
+- It must survive being wrong: a direction, a few lasting skills, and a review every six months.
+- Disclose the variables that could cause the plan to fail.
+- The plan's content is not final. Ameya and Claude will work through it together.
+
+### Graphs
+
+- Plot age against the decisions to make and current aptitude for subjects.
+- There is no data on individual readers, so define segments and build a capability matrix from them.
+- Segments describe people; they do not create separate plans. There is still one plan for everyone.
+
+### Chapter outline (Claude's recommendation, parked until Ameya has discussed it)
+
+1. You already live with AI
+2. How far we have come: technology through human history
+3. What changed each time: work lost, work created, lives improved
+4. How AI got here, and how it works in plain words
+5. Where AI stands today: what it can and can't do
+6. The promises, the risks and the hype: forming your own view
+7. What AI threatens to end
+8. What AI opens doors to
+9. Choosing what to study
+10. Becoming employable, and staying employable
+11. Starting a business: skills, services and products
+12. Your plan: 30 days, 12 months, 3 years
+
+Chapters 9 to 11 were written before the "not a career guidance plan" decision and need rethinking.
+
+## Audience
+
+- Aged 16 to 21, still in education.
+- All streams and backgrounds, not only tech-leaning students.
+- Heavy users of technology and social media, but mostly with little or no coding experience.
+- Location does not matter. Keep the deck global.
+
+## Message
+
+- Say clearly what AI threatens to end.
+- Say just as clearly what it opens doors to.
+- Guide the reader towards decisions; don't only inform.
+- Earn the hope: be honest about what is ending, then show what people can do about it.
+
+### AI does not reach every occupation in the same way
+
+- Do not assume everyone uses AI. In work such as shipping, supply chain, construction, civil and automotive, people on the ground mostly use software built for operational excellence and efficiency, and AI has not touched them yet.
+- In those industries AI mostly reaches senior management, who use it for business decisions and strategy.
+- This is Ameya's view from experience. Support it with sources, and note exceptions, before stating it as fact in a lesson.
+
+## Tone
+
+Preachy is acceptable, but it must stay hopeful and give clear guidance.
+
+## Content rules
+
+- Write so a 10-year-old can read and understand it: short sentences, everyday words. The topics and examples still suit ages 16 to 21.
+- Mention the complex parts, but don't explain them in depth. Link to free, public, easy-to-follow references for readers who want more, mainly YouTube videos, plus white papers. Check every link before adding it.
+- Used two ways: read alone on a personal device, and presented live.
+- Text-heavy lessons are fine.
+- No length limit: 100+ lessons or about 4 hours of reading is acceptable.
+- The chain of thought must hold from lesson to lesson, and the text must be easy to read.
+- Presentation only: no quizzes, tap-to-reveal or other interaction beyond navigation.
+
+## Working suggestions (not yet agreed)
+
+- Explain technical terms in plain words on first use, and start from things the audience knows, such as social media feeds.
+- Use global examples; avoid country-specific exams, salaries and currencies.
+- Source factual claims about jobs and AI, and separate evidence from prediction.
+- About 10 lessons per chapter, each chapter ending on the question the next one answers.
+
+## Open questions
+
+- Capability matrix: which segments and which capabilities.
+- Chapters and lessons: under discussion. Do not build from the outline above until it is agreed.

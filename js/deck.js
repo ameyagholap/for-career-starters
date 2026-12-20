@@ -1,0 +1,149 @@
+/*
+  The one place that holds the order of the deck.
+
+  To add a lesson: create its HTML page in lessons/, then add one line here.
+  The menu, arrow keys and swipes all follow this list.
+
+  Example chapter:
+  {
+    title: 'Chapter title',
+    lessons: [
+      { title: 'Lesson title', file: 'lessons/lesson-file.html' }
+    ]
+  }
+*/
+(function () {
+  'use strict';
+
+  var COVER = { title: 'Welcome', file: 'index.html' };
+  var CHAPTERS = [];
+
+  // This script lives in js/, so the deck's root is one level up.
+  var ROOT = new URL('../', document.currentScript.src);
+
+  function urlOf(page) {
+    return new URL(page.file, ROOT).href;
+  }
+
+  var pages = CHAPTERS.reduce(function (all, chapter) {
+    return all.concat(chapter.lessons);
+  }, [COVER]);
+
+  // "/" and "/index.html" are the same page.
+  var here = (location.origin === 'null' ? 'file://' : location.origin) +
+    location.pathname.replace(/\/$/, '/index.html');
+  var current = pages.findIndex(function (page) {
+    return urlOf(page) === here;
+  });
+
+  function go(step) {
+    var target = current === -1 ? undefined : pages[current + step];
+    if (target) location.href = urlOf(target);
+  }
+
+  function el(tag, attrs, text) {
+    var node = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (key) {
+      node.setAttribute(key, attrs[key]);
+    });
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  /* ---------- Menu ---------- */
+
+  function menuLink(page) {
+    var link = el('a', { href: urlOf(page) }, page.title);
+    if (page === pages[current]) link.setAttribute('aria-current', 'page');
+    return link;
+  }
+
+  var menu = el('nav', { id: 'menu', class: 'menu', 'aria-label': 'Chapters and lessons' });
+  menu.appendChild(el('p', { class: 'menu-title' }, 'Future-Proof'));
+  menu.appendChild(menuLink(COVER));
+
+  CHAPTERS.forEach(function (chapter, index) {
+    menu.appendChild(el('h2', {}, (index + 1) + '. ' + chapter.title));
+    var list = el('ol');
+    chapter.lessons.forEach(function (lesson) {
+      var item = el('li');
+      item.appendChild(menuLink(lesson));
+      list.appendChild(item);
+    });
+    menu.appendChild(list);
+  });
+
+  var toggle = el('button', {
+    type: 'button',
+    class: 'menu-toggle',
+    'aria-controls': 'menu',
+    'aria-expanded': 'false'
+  }, 'Menu');
+  var scrim = el('div', { class: 'scrim' });
+
+  function menuIsOpen() {
+    return document.body.classList.contains('menu-open');
+  }
+
+  function setMenu(open) {
+    document.body.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? 'Close' : 'Menu';
+  }
+
+  toggle.addEventListener('click', function () { setMenu(!menuIsOpen()); });
+  scrim.addEventListener('click', function () { setMenu(false); });
+
+  document.body.prepend(toggle, menu, scrim);
+
+  var active = menu.querySelector('[aria-current]');
+  if (active) {
+    menu.scrollTop = active.offsetTop - menu.clientHeight / 2;
+  }
+
+  /* ---------- Arrow keys ---------- */
+
+  document.addEventListener('keydown', function (event) {
+    // Leave browser shortcuts such as Alt+Left alone.
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.key === 'Escape' && menuIsOpen()) {
+      setMenu(false);
+      toggle.focus();
+    } else if (event.key === 'ArrowRight') {
+      go(1);
+    } else if (event.key === 'ArrowLeft') {
+      go(-1);
+    }
+  });
+
+  /* ---------- Swipes ---------- */
+
+  var start = null;
+
+  document.addEventListener('touchstart', function (event) {
+    // Two fingers means zooming, not swiping.
+    start = event.touches.length === 1
+      ? { x: event.touches[0].clientX, y: event.touches[0].clientY }
+      : null;
+  }, { passive: true });
+
+  document.addEventListener('touchcancel', function () { start = null; });
+
+  document.addEventListener('touchend', function (event) {
+    if (!start) return;
+    var dx = event.changedTouches[0].clientX - start.x;
+    var dy = event.changedTouches[0].clientY - start.y;
+    start = null;
+
+    // A page that is zoomed in needs sideways drags for looking around.
+    if (window.visualViewport && window.visualViewport.scale > 1.05) return;
+    // Must be long enough, and clearly sideways rather than a scroll.
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+
+    if (menuIsOpen()) {
+      if (dx < 0) setMenu(false);
+      return;
+    }
+    go(dx < 0 ? 1 : -1);
+  }, { passive: true });
+})();
