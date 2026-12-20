@@ -65,7 +65,9 @@
       lessons: [
         { title: 'Increasing Capability of Frontier Models', file: 'lessons/frontier-models.html' },
         { title: 'Lack of Regulation', file: 'lessons/lack-of-regulation.html' },
+        { title: 'Encryption at Risk', file: 'lessons/encryption-at-risk.html' },
         { title: 'Lack of Control', file: 'lessons/lack-of-control.html' },
+        { title: 'Lack of Privacy', file: 'lessons/lack-of-privacy.html' },
         { title: 'Lack of Impact Analysis', file: 'lessons/lack-of-impact-analysis.html' },
         { title: 'Destruction of Wealth', file: 'lessons/destruction-of-wealth.html' },
         { title: 'Doomsday', file: 'lessons/doomsday.html' }
@@ -78,6 +80,7 @@
         { title: 'Constraints', file: 'lessons/constraints.html' },
         { title: 'Skills', file: 'lessons/skills.html' },
         { title: 'Judgement', file: 'lessons/judgement.html' },
+        { title: 'Learning Quickly', file: 'lessons/learning-quickly.html' },
         { title: 'What to Look Out For', file: 'lessons/what-to-look-out-for.html' },
         { title: 'Humans to Save Humans', file: 'lessons/humans-to-save-humans.html' }
       ]

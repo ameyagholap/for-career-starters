@@ -4,7 +4,7 @@
 
 **Subtitle:** How far technology has brought us, where AI really stands today, and how to think clearly about what comes next
 
-**Status:** landing page, About Ameya, Chapter 1 (five lessons), Chapter 2 (ten lessons), Chapter 3 (nine lessons), Chapter 4 (six lessons), Chapter 5 (six lessons) and the closing page are built. Further chapters and lessons are still being discussed.
+**Status:** landing page, About Ameya, Chapter 1 (five lessons), Chapter 2 (ten lessons), Chapter 3 (nine lessons), Chapter 4 (eight lessons), Chapter 5 (seven lessons) and the closing page are built. Further chapters and lessons are still being discussed.
 
 ## Purpose
 
@@ -56,7 +56,7 @@ Chapters contain lessons. One lesson is one page.
 3. **Role of STEM** (`lessons/role-of-stem.html`): the same timeline view, only for the years that mattered to STEM, with achievements and some failures. Each entry names the parts of STEM that led it.
    - Non-STEM work shapes culture and how societies thrive. STEM opens new possibilities for collective growth. Respect both.
    - Show how the four parts aid each other, and why deep study in each one matters.
-4. **Role of Technology** (`lessons/role-of-technology.html`): the same view, only for technology and computing. It introduces the age of AI and AI becoming accessible to the general public. It ends by looking back at the whole journey, which leads into Key Takeaways.
+4. **Role of Technology** (`lessons/role-of-technology.html`): the same view, only for technology and computing. It introduces the age of AI and AI becoming accessible to the general public. It only says how computers became easier for more people to use. The history of AI itself is told once, in How AI Came to Be. It ends by looking back at the whole journey, which leads into Key Takeaways.
 5. **Key Takeaways** (`lessons/key-takeaways-how-far-we-have-come.html`): why this journey matters, the common themes, and how AI may keep the themes but disrupt long-standing ways of working and living together. The tone is immersive and revealing. It closes with one small action, then leads into Chapter 2 through the story of using fire before learning to make it.
 
 **Understanding AI** (Chapter 2)
@@ -64,7 +64,7 @@ Chapters contain lessons. One lesson is one page.
 This chapter is free of all opinions. It only conveys information that helps readers understand AI and how it came to be. Leave out beliefs, advice, predictions and calls to action. Where experts disagree or something is not known, say so.
 
 1. **What AI Is** (`lessons/what-ai-is.html`)
-2. **How AI Came to Be** (`lessons/how-ai-came-to-be.html`)
+2. **How AI Came to Be** (`lessons/how-ai-came-to-be.html`): the one place for the history of AI. Other lessons mention a milestone only when their own point needs it.
 3. **How Machines Learn** (`lessons/how-machines-learn.html`)
 4. **Inside a Neural Network** (`lessons/inside-a-neural-network.html`)
 5. **How AI Chat Works** (`lessons/how-ai-chat-works.html`)
@@ -79,7 +79,7 @@ This chapter is free of all opinions. It only conveys information that helps rea
 
 **Building Opinions on AI** (Chapter 3)
 
-Opinions are welcome here. Keep the tone hopeful, but say plainly where jobs are already displaced or are likely to be within two years. Every lesson has "Jobs at risk" (already shrinking, and our guess for the next two years) and "Where the hope is". Label guesses as guesses, and Ameya's own estimates as his.
+Opinions are welcome here. Keep the tone hopeful, but say plainly where jobs are already displaced or are likely to be within two years. Every lesson has "Jobs at risk" (already shrinking, and "Ameya's guess for the next two years") and "Where the hope is". Label guesses and estimates as Ameya's.
 
 1. **Language** (`lessons/language.html`)
 2. **Knowledge** (`lessons/knowledge.html`)
@@ -96,11 +96,13 @@ Opinions are welcome here. Keep the tone hopeful, but say plainly where jobs are
 Explains the fears fairly, always with "The other side". Present Destruction of Wealth and Doomsday as theories, not forecasts. Readers are as young as 16, so never leave them in despair.
 
 1. **Increasing Capability of Frontier Models** (`lessons/frontier-models.html`): how fast models from Anthropic, OpenAI and Google improve, and what each company says it is aiming for.
-2. **Lack of Regulation** (`lessons/lack-of-regulation.html`): told through encryption, quantum computers and post-quantum security. AI found a theoretical attack on the maths behind ML-KEM and ML-DSA. It did not break them, and the page must keep saying so unless that changes.
-3. **Lack of Control** (`lessons/lack-of-control.html`)
-4. **Lack of Impact Analysis** (`lessons/lack-of-impact-analysis.html`)
-5. **Destruction of Wealth** (`lessons/destruction-of-wealth.html`)
-6. **Doomsday** (`lessons/doomsday.html`)
+2. **Lack of Regulation** (`lessons/lack-of-regulation.html`): what rules for AI could ask, where they stand in each part of the world, and why they come slowly.
+3. **Encryption at Risk** (`lessons/encryption-at-risk.html`): encryption, quantum computers and post-quantum security. AI found a theoretical attack on the maths behind ML-KEM and ML-DSA. It did not break them, and the page must keep saying so unless that changes.
+4. **Lack of Control** (`lessons/lack-of-control.html`)
+5. **Lack of Privacy** (`lessons/lack-of-privacy.html`): how frontier models are trained on almost everything people make public, and on chats unless people say no. Do not claim that private messages are used; companies say they are not. Treat all companies alike, Anthropic included. Company settings change often, so tell readers to check.
+6. **Lack of Impact Analysis** (`lessons/lack-of-impact-analysis.html`)
+7. **Destruction of Wealth** (`lessons/destruction-of-wealth.html`)
+8. **Doomsday** (`lessons/doomsday.html`)
 
 **So, What Next?** (Chapter 5)
 
@@ -110,8 +112,9 @@ Answers the fears of Chapter 4 with hope that is earned. Returns to the theme of
 2. **Constraints** (`lessons/constraints.html`): hardware, electricity, water, cost to the planet, money and friction between countries. Ends on why limits help.
 3. **Skills** (`lessons/skills.html`): why real skills last, and why people may become multi-skilled. The 25 to 30 years is Ameya's estimate; keep the opposing forecast beside it.
 4. **Judgement** (`lessons/judgement.html`): why judgement may never fully move to machines. This is Ameya's belief; keep the section on where it is being tested.
-5. **What to Look Out For** (`lessons/what-to-look-out-for.html`): signs to watch, and examples of work in plain sight. Examples only, never a recommendation.
-6. **Humans to Save Humans** (`lessons/humans-to-save-humans.html`): why a full shutdown or a full handover is unlikely, and the hard problems worth using AI for.
+5. **Learning Quickly** (`lessons/learning-quickly.html`): Ameya's core belief, with what research says works, learning by making, and using AI without letting it do the learning. Keep his beliefs and the research apart.
+6. **What to Look Out For** (`lessons/what-to-look-out-for.html`): signs to watch, and examples of work in plain sight. Examples only, never a recommendation.
+7. **Humans to Save Humans** (`lessons/humans-to-save-humans.html`): why a full shutdown or a full handover is unlikely, and the hard problems worth using AI for.
 
 **A Self Reflection** (`lessons/a-self-reflection.html`)
 
@@ -177,6 +180,7 @@ Preachy is acceptable, but it must stay hopeful and give clear guidance.
 
 ## Content rules
 
+- Ameya is the only author. Never write "we" or "our" for whoever made the deck; write "Ameya" or speak to "you". "We" is fine when it means all people.
 - Name the companies behind a milestone, on a "Companies" line, so readers can relate to it. Add one only where a company really took part. Older milestones, laws and pure science often have none. Include companies that did harm or failed, not just the winners.
 - Cloud and edge computing are milestones in both chapters.
 - Write so a 10-year-old can read and understand it: short sentences, everyday words. The topics and examples still suit ages 16 to 21.

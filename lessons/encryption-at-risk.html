@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Encryption at Risk | Future-Proof</title>
+  <meta name="description" content="How secret locks made of maths protect you, why quantum computers could open them, and what AI found in the new ones.">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/deck.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1 class="page-title">Encryption at Risk</h1>
+    <p class="lead">Secret locks protect your messages, your money and your hospital. The world has to change them, and AI has just made that more urgent.</p>
+
+    <section class="section">
+      <h2>The secret locks around you</h2>
+      <p>When you send a message or pay online, your data travels through many computers that you do not know. To keep it safe, it is mixed up so that only the right person can read it. This is called <strong>encryption</strong>. Think of it as a lock made of maths.</p>
+      <p>Banks, hospitals, phones, power stations and armies all depend on locks like this. If they failed, someone could read your messages, pretend to be your bank or send a false update to your phone.</p>
+    </section>
+
+    <section class="section">
+      <h2>How two strangers can share a secret</h2>
+      <p>Here is a puzzle. You open a shop's website for the first time. You and the shop have never met. How can you agree on a secret key, when others may be listening?</p>
+      <p>The answer is a lock with two keys. One key is public. Anyone can use it to lock a box. The other key is private. Only the shop has it, and only that key can open the box. So you can lock your secret and send it, and nobody on the way can look inside.</p>
+      <p>For this to work, nobody must be able to work out the private key from the public one. Many of these locks use a simple trick. It is easy to multiply two very large numbers. It is extremely hard to go back and find the two numbers from the answer.</p>
+      <p>Try it with small ones. What is 13 times 17? You can work it out. Now, which two numbers make 323 when you multiply them? That is harder. (It is 17 and 19.) Real locks use numbers that are hundreds of digits long. With the methods people know today, a normal computer would need longer than the age of the universe.</p>
+    </section>
+
+    <section class="section">
+      <h2>The quantum problem</h2>
+      <p>A <strong>quantum computer</strong> is a different kind of machine. It uses the strange rules of very tiny things, such as atoms.</p>
+      <p>A normal computer works with bits. Each bit is 0 or 1. A quantum computer works with quantum bits, or <strong>qubits</strong>. Until you read it, a qubit can be a mix of 0 and 1. With the right steps, the wrong answers cancel each other out, like two waves that meet and go flat. The right answer is what is left.</p>
+      <p>This does not make it faster at everything. It helps only with a few kinds of problem. But finding those two large numbers is one of them. A mathematician called Peter Shor showed this in 1994. So a big enough quantum computer could open many of the locks in use today.</p>
+      <p>No machine today is big enough. But the target is getting closer. In 2019, researchers thought it would need about 20 million qubits. In 2025, a new study brought this down to less than one million.</p>
+    </section>
+
+    <section class="section">
+      <h2>Why it matters now</h2>
+      <p>You may think: if the machine does not exist, why worry? Because someone can steal locked data today, keep it, and open it years later. Experts call this <strong>harvest now, decrypt later</strong>.</p>
+      <p>It does not matter much for a message about lunch. It matters a lot for secrets that must last, such as health records, the names of people in danger or the plans of a country.</p>
+    </section>
+
+    <section class="section">
+      <h2>A new kind of lock</h2>
+      <p>The answer is a lock built on maths that should be hard even for a quantum computer. This is called <strong>post-quantum</strong> encryption. After years of open testing, the United States published the first three standards in August 2024. Other countries use them too.</p>
+      <p>Two of them are called ML-KEM and ML-DSA. The first helps two strangers to share a secret key. The second works like a signature, to show that a message or an update is real.</p>
+      <p>Both hide a secret in a huge grid of points. Picture dots on squared paper. If someone marks a spot near a dot, you can easily find the closest dot. Now imagine a grid that goes not in two directions, but in hundreds. Finding the closest dot becomes extremely hard, even for a computer.</p>
+    </section>
+
+    <section class="section">
+      <h2>Changing all the locks</h2>
+      <p>Now the whole world has to change its locks. This is what needs to be done:</p>
+      <ul class="takeaways">
+        <li><strong>Find every old lock.</strong> Many companies do not know all the places where they use encryption.</li>
+        <li><strong>Protect long-lasting secrets first.</strong> They are the ones worth stealing today.</li>
+        <li><strong>Use old and new locks together for a while.</strong> If one fails, the other still holds.</li>
+        <li><strong>Look for machines that cannot be changed.</strong> Some old machines in factories and hospitals were never made to be updated.</li>
+        <li><strong>Make locks easy to change.</strong> The new ones may need to be replaced one day as well.</li>
+      </ul>
+      <p>Some of this has begun. Browsers such as Chrome and Safari, and apps such as Signal and iMessage, already use the new locks. Google wants to finish its change by 2029. The US government has given its own offices until 2035, with the most important systems by 2030 and 2031.</p>
+    </section>
+
+    <section class="section">
+      <h2>Then AI found a crack</h2>
+      <p>On 30 November 2026, Anthropic shared a surprise. Its AI models, not yet released to the public, had found a new way to attack the maths behind ML-KEM and ML-DSA. People had studied this kind of maths for years and had not found it.</p>
+      <p>It is important to understand what this does <em>not</em> mean. <strong>The locks are not broken.</strong> The attack works only on paper. It needs a huge quantum computer that does not exist, and it helps only with locks far bigger than the ones in use. A group of 21 experts checked it and called the computing power it needs "galactic". Your messages and your bank are not in danger from it.</p>
+      <p>So why did it make news? Because of who found it. The same experts expect the attack to get better. Anthropic said that it now trusts this kind of maths a little less in the long run. If today's AI can find a small crack, what will the next one find?</p>
+    </section>
+
+    <section class="section">
+      <h2>What the experts say to do</h2>
+      <p>You might expect the advice to be "stop and wait". It is the opposite. The old locks are much easier for a quantum computer to open than the new ones.</p>
+      <p>On 2 December 2026, the US National Security Agency told the people who run the country's most secret systems to move to the new locks faster, starting at once. It gave the discoveries made by AI companies as a reason.</p>
+    </section>
+
+    <section class="section">
+      <h2>Who decides what to tell the world?</h2>
+      <p>Anthropic told some experts and the US government first, and the public later. Some people found that careful. One expert called it irresponsible, because it led to wild rumours.</p>
+      <p>The point is this: the company made that choice by itself. This is where the last lesson and this one meet. Next time, it could be a different company, or a criminal who tells nobody.</p>
+    </section>
+
+    <section class="section">
+      <h2>The other side</h2>
+      <p>The story of the locks is also a hopeful one. People saw the quantum problem coming, and built an answer before the danger arrived. The crack was found by people who told others about it, so that it can be studied. AI can find weak locks, and it can also help people to build stronger ones.</p>
+      <p>There is also something simple that you can do. When your phone or an app asks you to update, do it. New locks often arrive in an update.</p>
+      <p>And the world will need many people to find the old locks, change them and test the new ones. Most of that work has not been done yet.</p>
+      <p class="learn-more"><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">Read: What Anthropic's AI found, and why it is not a reason to panic (MIT Technology Review)</a></p>
+      <p class="learn-more"><a href="https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/">Read: Questions and answers about the result (Trail of Bits)</a></p>
+      <p class="learn-more"><a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">Read: The first post-quantum standards (NIST)</a></p>
+      <p class="learn-more"><a href="https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/">Read: Why the NSA wants the change to go faster (Breaking Defense)</a></p>
+    </section>
+  </main>
+</body>
+</html>
