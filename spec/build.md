@@ -32,6 +32,11 @@ The deck opens straight from disk, with no server, build step or internet connec
 - All menu items are the same size and weight. Lessons are indented under their chapter. The current page is shown by colour.
 - No progress bar and no "resume where you left off".
 
+## Reading time
+
+- Every page shows its reading time under the title. `js/deck.js` counts the words on the page, at 200 words a minute.
+- The landing page shows the time for the whole deck. This is plain text in `index.html`. Update it when lessons are added or become much longer.
+
 ## Responsiveness
 
 Every page and all content must work from phone to projector.

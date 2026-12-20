@@ -4,7 +4,7 @@
 
 **Subtitle:** How far technology has brought us, where AI really stands today, and how to think clearly about what comes next
 
-**Status:** landing page, About Ameya, Chapter 1 (five lessons), Chapter 2 (ten lessons), Chapter 3 (eight lessons) and Chapter 4 (six lessons) are built. Further chapters and lessons are still being discussed.
+**Status:** landing page, About Ameya, Chapter 1 (five lessons), Chapter 2 (ten lessons), Chapter 3 (nine lessons), Chapter 4 (six lessons), Chapter 5 (six lessons) and the closing page are built. Further chapters and lessons are still being discussed.
 
 ## Purpose
 
@@ -89,6 +89,7 @@ Opinions are welcome here. Keep the tone hopeful, but say plainly where jobs are
 6. **Agriculture** (`lessons/agriculture.html`)
 7. **Finance** (`lessons/finance.html`)
 8. **Investing** (`lessons/investing.html`)
+9. **Media & Entertainment** (`lessons/media-and-entertainment.html`): AI has nearly solved going from idea to creation; distribution remains. AI cannot perform, so live shows keep their value, but far fewer people may be needed behind the screen. Closes the chapter and leads into Chapter 4.
 
 **Why Experts Are Losing Hope with AI** (Chapter 4)
 
@@ -101,7 +102,22 @@ Explains the fears fairly, always with "The other side". Present Destruction of 
 5. **Destruction of Wealth** (`lessons/destruction-of-wealth.html`)
 6. **Doomsday** (`lessons/doomsday.html`)
 
-Figures in Chapters 2 to 4 are from 2024 to 2026 and will date. Review them every six months.
+**So, What Next?** (Chapter 5)
+
+Answers the fears of Chapter 4 with hope that is earned. Returns to the theme of the first chapter: people learn, build, fix and adapt.
+
+1. **Promises** (`lessons/promises.html`): a hopeful picture of what AI can deliver, mostly from things that already work somewhere.
+2. **Constraints** (`lessons/constraints.html`): hardware, electricity, water, cost to the planet, money and friction between countries. Ends on why limits help.
+3. **Skills** (`lessons/skills.html`): why real skills last, and why people may become multi-skilled. The 25 to 30 years is Ameya's estimate; keep the opposing forecast beside it.
+4. **Judgement** (`lessons/judgement.html`): why judgement may never fully move to machines. This is Ameya's belief; keep the section on where it is being tested.
+5. **What to Look Out For** (`lessons/what-to-look-out-for.html`): signs to watch, and examples of work in plain sight. Examples only, never a recommendation.
+6. **Humans to Save Humans** (`lessons/humans-to-save-humans.html`): why a full shutdown or a full handover is unlikely, and the hard problems worth using AI for.
+
+**A Self Reflection** (`lessons/a-self-reflection.html`)
+
+The last page, outside the chapters. Open but definite questions drawn from the whole deck, so readers feel surer of their own decisions. It gathers the small actions from earlier chapters and ends with a one-page plan: direction, skills, first step, signs to watch and a review in six months. It gives no answers.
+
+Figures in Chapters 2 to 5 are from 2024 to 2026 and will date. Review them every six months.
 
 ### The plan
 

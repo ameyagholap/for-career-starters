@@ -56,7 +56,8 @@
         { title: 'Pharma', file: 'lessons/pharma.html' },
         { title: 'Agriculture', file: 'lessons/agriculture.html' },
         { title: 'Finance', file: 'lessons/finance.html' },
-        { title: 'Investing', file: 'lessons/investing.html' }
+        { title: 'Investing', file: 'lessons/investing.html' },
+        { title: 'Media & Entertainment', file: 'lessons/media-and-entertainment.html' }
       ]
     },
     {
@@ -69,7 +70,23 @@
         { title: 'Destruction of Wealth', file: 'lessons/destruction-of-wealth.html' },
         { title: 'Doomsday', file: 'lessons/doomsday.html' }
       ]
+    },
+    {
+      title: 'So, What Next?',
+      lessons: [
+        { title: 'Promises', file: 'lessons/promises.html' },
+        { title: 'Constraints', file: 'lessons/constraints.html' },
+        { title: 'Skills', file: 'lessons/skills.html' },
+        { title: 'Judgement', file: 'lessons/judgement.html' },
+        { title: 'What to Look Out For', file: 'lessons/what-to-look-out-for.html' },
+        { title: 'Humans to Save Humans', file: 'lessons/humans-to-save-humans.html' }
+      ]
     }
+  ];
+
+  // Pages that come after the last chapter.
+  var CLOSING = [
+    { title: 'A Self Reflection', file: 'lessons/a-self-reflection.html' }
   ];
 
   // This script lives in js/, so the deck's root is one level up.
@@ -81,7 +98,7 @@
 
   var pages = CHAPTERS.reduce(function (all, chapter) {
     return all.concat(chapter.lessons);
-  }, INTRO);
+  }, INTRO).concat(CLOSING);
 
   // "/" and "/index.html" are the same page.
   var here = (location.origin === 'null' ? 'file://' : location.origin) +
@@ -161,6 +178,10 @@
     menu.appendChild(list);
   });
 
+  CLOSING.forEach(function (page) {
+    menu.appendChild(menuLink(page));
+  });
+
   var toggle = el('button', {
     type: 'button',
     class: 'menu-toggle',
@@ -189,6 +210,18 @@
     menu.querySelector('.has-current');
   if (active) {
     menu.scrollTop = active.offsetTop - menu.clientHeight / 2;
+  }
+
+  /* ---------- Reading time ---------- */
+
+  // Counted from the page's own words, so it stays right when the text changes.
+  // The landing page has no .page-title. It states the time for the whole deck.
+  var WORDS_PER_MINUTE = 200;
+  var title = document.querySelector('.page-title');
+  if (title) {
+    var words = document.querySelector('main').textContent.trim().split(/\s+/).length;
+    var minutes = Math.max(1, Math.round(words / WORDS_PER_MINUTE));
+    title.after(el('p', { class: 'reading-time' }, minutes + ' min read'));
   }
 
   /* ---------- Previous and Next links ---------- */
