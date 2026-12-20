@@ -4,7 +4,7 @@
 
 **Subtitle:** How far technology has brought us, where AI really stands today, and how to think clearly about what comes next
 
-**Status:** landing page, About Ameya and Chapter 1 (five lessons) and Chapter 2 (nine lessons) are built. Further chapters and lessons are still being discussed.
+**Status:** landing page, About Ameya, Chapter 1 (five lessons), Chapter 2 (ten lessons), Chapter 3 (eight lessons) and Chapter 4 (six lessons) are built. Further chapters and lessons are still being discussed.
 
 ## Purpose
 
@@ -68,13 +68,40 @@ This chapter is free of all opinions. It only conveys information that helps rea
 3. **How Machines Learn** (`lessons/how-machines-learn.html`)
 4. **Inside a Neural Network** (`lessons/inside-a-neural-network.html`)
 5. **How AI Chat Works** (`lessons/how-ai-chat-works.html`)
-6. **Role of Hardware** (`lessons/role-of-hardware.html`)
-7. **Why AI Makes Mistakes** (`lessons/why-ai-makes-mistakes.html`)
-8. **Where AI Is Used Today** (`lessons/where-ai-is-used-today.html`)
-9. **Key Takeaways** (`lessons/key-takeaways-understanding-ai.html`)
+6. **AI Inferencing** (`lessons/ai-inferencing.html`): why it feels like AI is thinking, how agents such as Claude Code and Meta Muse decide what to do, and how this differs from a brain.
+7. **Role of Hardware** (`lessons/role-of-hardware.html`)
+8. **Why AI Makes Mistakes** (`lessons/why-ai-makes-mistakes.html`)
+9. **Where AI Is Used Today** (`lessons/where-ai-is-used-today.html`)
+10. **Key Takeaways** (`lessons/key-takeaways-understanding-ai.html`)
 
 - Role of Hardware explains how chips, data centres, cables and phones made it possible to bring AI to the general public.
 - Where AI Is Used Today uses Eurostat figures to show uneven use. They fit Ameya's view that AI has barely reached construction and transport, but they count companies, not workers.
+
+**Building Opinions on AI** (Chapter 3)
+
+Opinions are welcome here. Keep the tone hopeful, but say plainly where jobs are already displaced or are likely to be within two years. Every lesson has "Jobs at risk" (already shrinking, and our guess for the next two years) and "Where the hope is". Label guesses as guesses, and Ameya's own estimates as his.
+
+1. **Language** (`lessons/language.html`)
+2. **Knowledge** (`lessons/knowledge.html`)
+3. **Programming** (`lessons/programming.html`)
+4. **Legal** (`lessons/legal.html`)
+5. **Pharma** (`lessons/pharma.html`)
+6. **Agriculture** (`lessons/agriculture.html`)
+7. **Finance** (`lessons/finance.html`)
+8. **Investing** (`lessons/investing.html`)
+
+**Why Experts Are Losing Hope with AI** (Chapter 4)
+
+Explains the fears fairly, always with "The other side". Present Destruction of Wealth and Doomsday as theories, not forecasts. Readers are as young as 16, so never leave them in despair.
+
+1. **Increasing Capability of Frontier Models** (`lessons/frontier-models.html`): how fast models from Anthropic, OpenAI and Google improve, and what each company says it is aiming for.
+2. **Lack of Regulation** (`lessons/lack-of-regulation.html`): told through encryption, quantum computers and post-quantum security. AI found a theoretical attack on the maths behind ML-KEM and ML-DSA. It did not break them, and the page must keep saying so unless that changes.
+3. **Lack of Control** (`lessons/lack-of-control.html`)
+4. **Lack of Impact Analysis** (`lessons/lack-of-impact-analysis.html`)
+5. **Destruction of Wealth** (`lessons/destruction-of-wealth.html`)
+6. **Doomsday** (`lessons/doomsday.html`)
+
+Figures in Chapters 2 to 4 are from 2024 to 2026 and will date. Review them every six months.
 
 ### The plan
 

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Inferencing | Future-Proof</title>
+  <meta name="description" content="What happens when a trained AI model is put to work, how AI agents decide what to do, and why it can feel like AI is thinking.">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/deck.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1 class="page-title">AI Inferencing</h1>
+    <p class="lead">It writes "Let me think about that." Then it makes a plan, changes its mind and fixes its own mistake. What is really going on?</p>
+
+    <section class="section">
+      <h2>Learning and using</h2>
+      <p>An AI model has two parts to its life. The first is <strong>training</strong>, when it learns from examples. The second is <strong>inference</strong>, when people use what it has learned. Using a model like this is also called <strong>inferencing</strong>.</p>
+      <p>Think of a student. Training is the years of study. Inference is the exam. In the exam, the student uses what is already in their head to answer questions they have not seen before.</p>
+      <p>Each time you send a message to an AI tool, inference happens. Your words are turned into numbers. The numbers pass through the network, and out comes one token. Then it happens again for the next token. The numbers inside the model do not change while it answers you. It is not learning from you as you talk.</p>
+    </section>
+
+    <section class="section">
+      <h2>How it can "think" first</h2>
+      <p>What is 17 times 24? Most people cannot say it at once. But on paper, they can do it in small steps.</p>
+      <p>AI models are similar. They often do better when they write down steps before they give the answer. Since 2024, many models have been trained to do this. They are called <strong>reasoning models</strong>. The tool may show you the steps under a word such as "Thinking".</p>
+      <p>These steps are made in the same way as any other text, one token at a time. Each step becomes part of what the model reads before it writes the next one. So an early step can change a later one. The model can also write "wait, that is wrong" and try another way.</p>
+    </section>
+
+    <section class="section">
+      <h2>What is an AI agent?</h2>
+      <p>A chat tool gives you an answer. An <strong>agent</strong> is given a goal, and takes steps to reach it. It has three main parts.</p>
+      <ul class="takeaways">
+        <li><strong>A model</strong>, which works out what to do next.</li>
+        <li><strong>Tools</strong>, which let it do things, such as search the web, open a file or send an email.</li>
+        <li><strong>A normal computer program around them.</strong> It passes messages between the model and the tools, and checks what is allowed.</li>
+      </ul>
+      <p>The model itself can only write. When it wants to use a tool, it writes a request, such as "open this file". The program around it does the work and gives the result back to the model as text.</p>
+    </section>
+
+    <section class="section">
+      <h2>How an agent decides</h2>
+      <p>An agent works in a loop. It looks, acts, checks, and then goes round again.</p>
+      <h3>Claude Code</h3>
+      <p>Claude Code is an agent made by Anthropic. It is mostly used to write and fix software. Say you type: "The login page is broken. Fix it." It might do this:</p>
+      <ul class="takeaways">
+        <li><strong>Look.</strong> It runs the program's tests and reads the error message.</li>
+        <li><strong>Look more.</strong> The error names a file, so it opens that file.</li>
+        <li><strong>Act.</strong> It changes a few lines.</li>
+        <li><strong>Check.</strong> It runs the tests again. One still fails.</li>
+        <li><strong>Go round again.</strong> It reads the new error and tries another change.</li>
+        <li><strong>Stop.</strong> The tests pass, so it tells you what it did.</li>
+      </ul>
+      <p>Nobody wrote this list of steps in advance. At each turn, the model reads everything so far: your request, the steps it took and what came back. Then it works out a likely good next step. That is the decision. A long job is many small decisions in a row.</p>
+      <h3>Meta Muse</h3>
+      <p>Muse is a personal agent that Meta launched in September 2026. It is made for everyday tasks, such as planning a trip. You give it a goal. It makes a plan, uses a web browser and the apps you connect, and can go on working after you close the app.</p>
+      <p>Meta says that a second agent, called Sentinel, checks what Muse wants to do. It can allow a step, block it or ask you first. Muse is made to ask before steps such as sending an email or buying something.</p>
+      <p>Both tools can also start helper agents. Each helper does one part of the job, and the results are put together.</p>
+    </section>
+
+    <section class="section">
+      <h2>Why it feels like thinking</h2>
+      <p>There are clear reasons for this feeling.</p>
+      <ul class="takeaways">
+        <li><strong>It uses our words.</strong> It learned from text written by people. People write "I think", "hmm" and "let me check". So it does too.</li>
+        <li><strong>It shows its steps.</strong> When we see steps, we imagine a mind behind them.</li>
+        <li><strong>It reacts to what happens.</strong> When something fails, it tries another way. We are used to seeing this in people and animals.</li>
+        <li><strong>It seems to remember.</strong> The earlier part of the chat is given to the model again each time. Some tools also save notes and read them later.</li>
+        <li><strong>It works alone.</strong> An agent can work for a long time without help. This looks like wanting something. But the goal came from the person who asked, and from its training.</li>
+        <li><strong>We see minds easily.</strong> People talk to their cars and pets. In 1966, some people felt that ELIZA, a very simple chat program, understood them.</li>
+      </ul>
+      <p>This feeling is common. In a study of 300 people in the United States, most said that ChatGPT might have at least some inner experience, such as feelings. People who used it more were more likely to say so. The study measured what people believe. It did not test ChatGPT.</p>
+    </section>
+
+    <section class="section">
+      <h2>Is it only a trick?</h2>
+      <p>Not only. Scientists at Anthropic looked inside one of their own models, called Claude, and found real work going on.</p>
+      <ul class="takeaways">
+        <li><strong>It planned ahead.</strong> When it wrote a poem, it chose a rhyming word first. Then it wrote a line that ended with that word.</li>
+        <li><strong>It did sums in its own way.</strong> To add 36 and 59, one part worked out a rough answer. Another part worked out the last digit. Together they gave 95.</li>
+        <li><strong>But it explained itself wrongly.</strong> When asked how it did the sum, it described the method taught in school. That is not what had happened inside.</li>
+      </ul>
+      <p>In another study, models were given hints that helped them answer. They often used a hint without saying so in their written steps. So the "thinking" that you see on the screen is not always a true record of how the answer was made.</p>
+    </section>
+
+    <section class="section">
+      <h2>Does AI have a brain of its own?</h2>
+      <p>It does not have a brain like ours. This is how they differ.</p>
+      <ul class="takeaways">
+        <li><strong>A brain</strong> is alive. It is part of a body that feels hunger, pain and tiredness. It keeps working when nobody is talking to it, and it goes on learning all the time.</li>
+        <li><strong>An AI model</strong> is a very long list of numbers, used by computer chips. It works when it is given something to work on. Its numbers stay the same until people train it again.</li>
+      </ul>
+      <p>Some questions are still open. Experts do not agree on what to call "thinking" or "understanding", or if a machine could ever do them as we do. There is also no agreed test that can show if a machine feels anything.</p>
+    </section>
+
+    <section class="section">
+      <h2>In short</h2>
+      <ul class="takeaways">
+        <li>Inference means using a trained model.</li>
+        <li>Writing down steps helps a model to get better answers.</li>
+        <li>An agent is a model, with tools, in a loop.</li>
+        <li>It feels like thinking because it talks like us, shows steps and reacts to what happens.</li>
+      </ul>
+      <p class="learn-more"><a href="https://www.youtube.com/watch?v=Bj9BD2D3DzA">Watch: Tracing the thoughts of a large language model (Anthropic)</a></p>
+      <p class="learn-more"><a href="https://code.claude.com/docs/en/how-claude-code-works">Read: How Claude Code works (Anthropic)</a></p>
+      <p class="learn-more"><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Read: Introducing Muse (Meta)</a></p>
+      <p class="learn-more"><a href="https://www.anthropic.com/research/tracing-thoughts-language-model">Read: Tracing the thoughts of a large language model (Anthropic)</a></p>
+      <p class="learn-more"><a href="https://arxiv.org/abs/2505.05410">Read: Reasoning models don't always say what they think (research paper)</a></p>
+      <p class="learn-more"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11008499/">Read: Do people think that AI has feelings? (research paper)</a></p>
+    </section>
+  </main>
+</body>
+</html>

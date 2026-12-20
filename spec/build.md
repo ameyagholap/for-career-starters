@@ -28,6 +28,7 @@ The deck opens straight from disk, with no server, build step or internet connec
 - Every page ends with Previous and Next links that name the page they lead to. The first page has no Previous, and the last has no Next.
 - A left-hand menu lists chapters and lessons, and lets the reader jump to any of them.
 - The menu stays visible on desktop and collapses on mobile.
+- Chapters in the menu expand and collapse. All are collapsed by default. Chapters a reader opens stay open from page to page until the tab is closed. When the current page is inside a collapsed chapter, the chapter itself is coloured.
 - All menu items are the same size and weight. Lessons are indented under their chapter. The current page is shown by colour.
 - No progress bar and no "resume where you left off".
 

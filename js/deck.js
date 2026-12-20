@@ -39,10 +39,35 @@
         { title: 'How Machines Learn', file: 'lessons/how-machines-learn.html' },
         { title: 'Inside a Neural Network', file: 'lessons/inside-a-neural-network.html' },
         { title: 'How AI Chat Works', file: 'lessons/how-ai-chat-works.html' },
+        { title: 'AI Inferencing', file: 'lessons/ai-inferencing.html' },
         { title: 'Role of Hardware', file: 'lessons/role-of-hardware.html' },
         { title: 'Why AI Makes Mistakes', file: 'lessons/why-ai-makes-mistakes.html' },
         { title: 'Where AI Is Used Today', file: 'lessons/where-ai-is-used-today.html' },
         { title: 'Key Takeaways', file: 'lessons/key-takeaways-understanding-ai.html' }
+      ]
+    },
+    {
+      title: 'Building Opinions on AI',
+      lessons: [
+        { title: 'Language', file: 'lessons/language.html' },
+        { title: 'Knowledge', file: 'lessons/knowledge.html' },
+        { title: 'Programming', file: 'lessons/programming.html' },
+        { title: 'Legal', file: 'lessons/legal.html' },
+        { title: 'Pharma', file: 'lessons/pharma.html' },
+        { title: 'Agriculture', file: 'lessons/agriculture.html' },
+        { title: 'Finance', file: 'lessons/finance.html' },
+        { title: 'Investing', file: 'lessons/investing.html' }
+      ]
+    },
+    {
+      title: 'Why Experts Are Losing Hope with AI',
+      lessons: [
+        { title: 'Increasing Capability of Frontier Models', file: 'lessons/frontier-models.html' },
+        { title: 'Lack of Regulation', file: 'lessons/lack-of-regulation.html' },
+        { title: 'Lack of Control', file: 'lessons/lack-of-control.html' },
+        { title: 'Lack of Impact Analysis', file: 'lessons/lack-of-impact-analysis.html' },
+        { title: 'Destruction of Wealth', file: 'lessons/destruction-of-wealth.html' },
+        { title: 'Doomsday', file: 'lessons/doomsday.html' }
       ]
     }
   ];
@@ -93,9 +118,41 @@
     menu.appendChild(menuLink(page));
   });
 
+  // Chapters start collapsed. The ones a reader opens stay open from page to
+  // page until the tab is closed. Storage can be blocked, so failing is fine.
+  var OPEN_KEY = 'future-proof-open-chapters';
+  var openChapters = [];
+  try {
+    openChapters = JSON.parse(sessionStorage.getItem(OPEN_KEY)) || [];
+  } catch (error) { /* Start with every chapter collapsed. */ }
+
   CHAPTERS.forEach(function (chapter, index) {
-    menu.appendChild(el('h2', {}, (index + 1) + '. ' + chapter.title));
-    var list = el('ol');
+    var number = index + 1;
+    var isOpen = openChapters.indexOf(number) !== -1;
+    var heading = el('h2');
+    var button = el('button', {
+      type: 'button',
+      class: 'chapter-toggle',
+      'aria-expanded': String(isOpen),
+      'aria-controls': 'chapter-' + number
+    }, number + '. ' + chapter.title);
+    if (chapter.lessons.indexOf(pages[current]) !== -1) button.classList.add('has-current');
+    heading.appendChild(button);
+    menu.appendChild(heading);
+
+    var list = el('ol', { id: 'chapter-' + number });
+    list.hidden = !isOpen;
+    button.addEventListener('click', function () {
+      isOpen = !isOpen;
+      list.hidden = !isOpen;
+      button.setAttribute('aria-expanded', String(isOpen));
+      openChapters = openChapters.filter(function (n) { return n !== number; });
+      if (isOpen) openChapters.push(number);
+      try {
+        sessionStorage.setItem(OPEN_KEY, JSON.stringify(openChapters));
+      } catch (error) { /* The menu still works without it. */ }
+    });
+
     chapter.lessons.forEach(function (lesson) {
       var item = el('li');
       item.appendChild(menuLink(lesson));
@@ -127,7 +184,9 @@
 
   document.body.prepend(toggle, menu, scrim);
 
-  var active = menu.querySelector('[aria-current]');
+  // Inside a collapsed chapter the lesson is hidden, so use its chapter instead.
+  var active = menu.querySelector('ol:not([hidden]) [aria-current], .menu > [aria-current]') ||
+    menu.querySelector('.has-current');
   if (active) {
     menu.scrollTop = active.offsetTop - menu.clientHeight / 2;
   }

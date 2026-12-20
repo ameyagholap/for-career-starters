@@ -97,7 +97,9 @@ main a {
 }
 
 /* Every item is the same size. Only the indent separates lessons from chapters. */
-.menu h2,
+.menu h2 { font-size: 1rem; }
+
+.chapter-toggle,
 .menu a {
   display: block;
   padding: 0.625rem 0.75rem;
@@ -114,12 +116,45 @@ main a {
   text-decoration: none;
 }
 
+.chapter-toggle {
+  position: relative;
+  width: 100%;
+  padding-right: 2rem;
+  border: 0;
+  border-radius: 0.375rem;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* Arrow: points right when collapsed, down when expanded. */
+.chapter-toggle::after {
+  content: "";
+  position: absolute;
+  top: 1.05rem;
+  right: 0.875rem;
+  width: 0.45rem;
+  height: 0.45rem;
+  border: solid var(--ink-soft);
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
+}
+
+.chapter-toggle[aria-expanded="true"]::after { transform: rotate(45deg); }
+
+/* Shows where the reader is while the chapter is collapsed. */
+.chapter-toggle.has-current[aria-expanded="false"] {
+  background: var(--paper);
+  color: var(--accent-text);
+}
+
 .menu ol {
   margin-left: 1.25rem;
   padding: 0;
   list-style: none;
 }
 
+.chapter-toggle:hover,
 .menu a:hover { background: var(--line); }
 
 .menu a[aria-current] {
