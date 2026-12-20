@@ -13,7 +13,7 @@
 | `index.html` | Landing page |
 | `about.html` | About Ameya, the second page |
 | `lessons/` | One HTML page per lesson |
-| `js/deck.js` | Chapter and lesson order, menu, arrow keys, swipes, Previous and Next links |
+| `js/deck.js` | Chapter and lesson order, menu, reading time, Read out loud button, arrow keys, swipes, Previous and Next links |
 | `css/style.css` | All styling |
 | `fonts/` | Source Serif 4 (headings) and Source Sans 3 (body), with their open licences |
 
@@ -36,6 +36,14 @@ The deck opens straight from disk, with no server, build step or internet connec
 
 - Every page shows its reading time under the title. `js/deck.js` counts the words on the page, at 200 words a minute.
 - The landing page shows the time for the whole deck. This is plain text in `index.html`. Update it when lessons are added or become much longer.
+
+## Read out loud
+
+- Every page has one button beside the reading time. It says "Read out loud", and "Mute" while the page is being read.
+- Pressing it again after muting carries on from the sentence where it stopped. At the end of the page it goes back to the start.
+- It uses the browser's own speech (the Web Speech API), so it works in Safari, Chrome, Brave and Firefox, and the voice depends on the reader's device. The button is hidden in browsers without it.
+- It reads the headings, text, lists and graph numbers. It skips the menu, the reading time and the "Read" and "Watch" links.
+- It stops when the reader leaves the page. It does not start by itself on the next page, because browsers only allow speech after a press.
 
 ## Responsiveness
 

@@ -230,6 +230,99 @@
     title.after(el('p', { class: 'reading-time' }, minutes + ' min read'));
   }
 
+  /* ---------- Read out loud ---------- */
+
+  // Uses the browser's own voice. Browsers without one do not get the button.
+  function addReadAloud() {
+    var speech = window.speechSynthesis;
+    var time = document.querySelector('.reading-time');
+    if (!speech || !window.SpeechSynthesisUtterance || !time) return;
+
+    var button = el('button', { type: 'button', class: 'read-aloud' }, 'Read out loud');
+    var tools = el('div', { class: 'page-tools' });
+    time.before(tools);
+    tools.appendChild(time);
+    tools.appendChild(button);
+
+    var sentences = [];
+    var next = 0;
+    // The sentence being spoken, or null when muted. Keeping hold of it also
+    // stops browsers from discarding it before it reports that it has ended.
+    var speaking = null;
+
+    function mute() {
+      var wasSpeaking = speaking;
+      speaking = null;
+      button.textContent = 'Read out loud';
+      if (wasSpeaking) speech.cancel();
+    }
+
+    function speakNext() {
+      if (next >= sentences.length) {
+        next = 0;
+        mute();
+        return;
+      }
+      var utterance = new SpeechSynthesisUtterance(sentences[next]);
+      utterance.lang = 'en-US';
+      // A muted sentence can still report back late. Only listen to the current one.
+      utterance.onend = function () {
+        if (speaking !== utterance) return;
+        next += 1;
+        speakNext();
+      };
+      utterance.onerror = function () {
+        if (speaking === utterance) mute();
+      };
+      speaking = utterance;
+      speech.speak(utterance);
+    }
+
+    button.addEventListener('click', function () {
+      if (speaking) {
+        mute();
+        return;
+      }
+      if (!sentences.length) sentences = sentencesToRead();
+      button.textContent = 'Mute';
+      // Clear anything left over, or it would be spoken first.
+      if (speech.speaking || speech.pending) speech.cancel();
+      speakNext();
+    });
+
+    // Speech can outlive its page, so stop it when the reader leaves.
+    window.addEventListener('pagehide', mute);
+  }
+
+  // One sentence at a time, because Chrome cuts off long passages.
+  function sentencesToRead() {
+    var all = [];
+    document.querySelectorAll(
+      'main h1, main h2, main h3, main p, main li, main caption, main tbody tr'
+    ).forEach(function (node) {
+      if (node.matches('.reading-time, .learn-more')) return;
+      // A timeline entry's heading and paragraphs are read on their own.
+      if (node.matches('li') && node.querySelector('p')) return;
+      // A heading with nothing but links under it would lead to silence.
+      if (node.matches('h2, h3') && node.nextElementSibling &&
+        node.nextElementSibling.matches('.learn-more')) return;
+
+      // Parts shown on separate lines or in table cells need a pause between them.
+      var text = node.matches('h1, h2, tr')
+        ? Array.from(node.childNodes).map(function (part) {
+          return part.textContent.trim();
+        }).filter(Boolean).join(', ')
+        : node.textContent;
+      text.replace(/\s+/g, ' ').trim()
+        .replace(/([.!?]["'”’)]*) /g, '$1\n')
+        .split('\n')
+        .forEach(function (sentence) { if (sentence) all.push(sentence); });
+    });
+    return all;
+  }
+
+  addReadAloud();
+
   /* ---------- Previous and Next links ---------- */
 
   function pagerLink(step, label, rel) {

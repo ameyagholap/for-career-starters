@@ -195,7 +195,7 @@ Preachy is acceptable, but it must stay hopeful and give clear guidance.
 - Text-heavy lessons are fine.
 - No length limit: 100+ lessons or about 4 hours of reading is acceptable.
 - The chain of thought must hold from lesson to lesson, and the text must be easy to read.
-- Presentation only: no quizzes, tap-to-reveal or other interaction beyond navigation.
+- Presentation only: no quizzes, tap-to-reveal or other interaction beyond navigation and the Read out loud button.
 
 ## Working suggestions (not yet agreed)
 

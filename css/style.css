@@ -229,6 +229,30 @@ main a {
   font-size: 0.875em;
 }
 
+/* The reading time and the Read out loud button, side by side. */
+.page-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-top: 0.75rem;
+}
+
+.page-tools .reading-time { margin-top: 0; }
+
+.read-aloud {
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--paper);
+  color: var(--accent-text);
+  font: 600 1rem var(--sans);
+  cursor: pointer;
+}
+
+.read-aloud:hover { background: var(--panel); }
+
 .lead {
   max-width: 34em;
   margin-top: 1.5rem;
