@@ -282,6 +282,12 @@ main a {
 .timeline .when { color: var(--ink-soft); }
 .timeline h3 { margin: 0 0 0.25rem; }
 
+.timeline .fields {
+  margin-top: 0.25rem;
+  color: var(--accent-text);
+  font-size: 0.875em;
+}
+
 .section .learn-more { margin-top: 1.5rem; }
 
 /* ---------- Bar graph (a table, so every number can be read) ---------- */

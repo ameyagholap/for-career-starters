@@ -4,7 +4,7 @@
 
 **Subtitle:** How far technology has brought us, where AI really stands today, and how to think clearly about what comes next
 
-**Status:** landing page, About Ameya and the first two lessons are built. Further chapters and lessons are still being discussed.
+**Status:** landing page, About Ameya and Chapter 1 (five lessons) are built. Further chapters and lessons are still being discussed.
 
 ## Purpose
 
@@ -53,6 +53,13 @@ Chapters contain lessons. One lesson is one page.
    - One free video or article per era. Claude suggests, Ameya reviews.
    - The closing section is the key takeaway, including a life of purpose.
 2. **Faster Every Decade** (`lessons/faster-every-decade.html`): a graph showing that each decade from the 1940s to the 2010s added more than the one before. It measures growth in yearly world output, and says what the number leaves out.
+3. **Role of STEM** (`lessons/role-of-stem.html`): the same timeline view, only for the years that mattered to STEM, with achievements and some failures. Each entry names the parts of STEM that led it.
+   - Non-STEM work shapes culture and how societies thrive. STEM opens new possibilities for collective growth. Respect both.
+   - Show how the four parts aid each other, and why deep study in each one matters.
+4. **Role of Technology** (`lessons/role-of-technology.html`): the same view, only for technology and computing. It introduces the age of AI and AI becoming accessible to the general public. It ends by looking back at the whole journey, which leads into Key Takeaways.
+5. **Key Takeaways** (`lessons/key-takeaways-how-far-we-have-come.html`): why this journey matters, the common themes, and how AI may keep the themes but disrupt long-standing ways of working and living together. The tone is immersive and revealing. It closes with one small action, then leads into Chapter 2 through the story of using fire before learning to make it.
+
+**Understanding AI** (Chapter 2): agreed as the next chapter. Lessons not yet agreed.
 
 ### The plan
 

@@ -25,7 +25,10 @@
       title: 'How far we have come',
       lessons: [
         { title: 'How Humans Evolved', file: 'lessons/how-humans-evolved.html' },
-        { title: 'Faster Every Decade', file: 'lessons/faster-every-decade.html' }
+        { title: 'Faster Every Decade', file: 'lessons/faster-every-decade.html' },
+        { title: 'Role of STEM', file: 'lessons/role-of-stem.html' },
+        { title: 'Role of Technology', file: 'lessons/role-of-technology.html' },
+        { title: 'Key Takeaways', file: 'lessons/key-takeaways-how-far-we-have-come.html' }
       ]
     }
   ];
