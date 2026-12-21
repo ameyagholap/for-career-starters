@@ -92,7 +92,8 @@
 
   // Pages that come after the last chapter.
   var CLOSING = [
-    { title: 'A Self Reflection', file: 'lessons/a-self-reflection.html' }
+    { title: 'A Self Reflection', file: 'lessons/a-self-reflection.html' },
+    { title: 'Hands-On Labs', file: 'lessons/hands-on-labs.html' }
   ];
 
   // This script lives in js/, so the deck's root is one level up.
@@ -322,6 +323,15 @@
   }
 
   addReadAloud();
+
+  /* ---------- External links ---------- */
+
+  // Links to other websites open in a new tab, so the deck stays open.
+  document.querySelectorAll('a[href^="http://"], a[href^="https://"]').forEach(function (link) {
+    if (link.host === location.host) return;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+  });
 
   /* ---------- Previous and Next links ---------- */
 

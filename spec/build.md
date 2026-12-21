@@ -13,7 +13,7 @@
 | `index.html` | Landing page |
 | `about.html` | About Ameya, the second page |
 | `lessons/` | One HTML page per lesson |
-| `js/deck.js` | Chapter and lesson order, menu, reading time, Read out loud button, arrow keys, swipes, Previous and Next links |
+| `js/deck.js` | Chapter and lesson order, menu, reading time, Read out loud button, external links in a new tab, arrow keys, swipes, Previous and Next links |
 | `css/style.css` | All styling |
 | `fonts/` | Source Serif 4 (headings) and Source Sans 3 (body), with their open licences |
 
@@ -31,6 +31,7 @@ The deck opens straight from disk, with no server, build step or internet connec
 - Chapters in the menu expand and collapse. All are collapsed by default. Chapters a reader opens stay open from page to page until the tab is closed. When the current page is inside a collapsed chapter, the chapter itself is coloured.
 - All menu items are the same size and weight. Lessons are indented under their chapter. The current page is shown by colour.
 - No progress bar and no "resume where you left off".
+- Links to other websites open in a new browser tab, so the deck stays open. `js/deck.js` does this for every page, so new pages need no extra markup.
 
 ## Reading time
 

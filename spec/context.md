@@ -4,7 +4,7 @@
 
 **Subtitle:** How far technology has brought us, where AI really stands today, and how to think clearly about what comes next
 
-**Status:** landing page, About Ameya, Chapter 1 (five lessons), Chapter 2 (ten lessons), Chapter 3 (ten lessons), Chapter 4 (nine lessons), Chapter 5 (eight lessons) and the closing page are built. Further chapters and lessons are still being discussed.
+**Status:** landing page, About Ameya, Chapter 1 (five lessons), Chapter 2 (ten lessons), Chapter 3 (ten lessons), Chapter 4 (nine lessons), Chapter 5 (eight lessons) and the two closing pages are built. Further chapters and lessons are still being discussed.
 
 ## Purpose
 
@@ -121,7 +121,11 @@ Answers the fears of Chapter 4 with hope that is earned. Returns to the theme of
 
 **A Self Reflection** (`lessons/a-self-reflection.html`)
 
-The last page, outside the chapters. Open but definite questions drawn from the whole deck, so readers feel surer of their own decisions. It gathers the small actions from earlier chapters and ends with a one-page plan: direction, skills, first step, signs to watch and a review in six months. It gives no answers.
+A closing page, outside the chapters. Open but definite questions drawn from the whole deck, so readers feel surer of their own decisions. It gathers the small actions from earlier chapters and ends with a one-page plan: direction, skills, first step, signs to watch and a review in six months. It gives no answers.
+
+**Hands-On Labs** (`lessons/hands-on-labs.html`)
+
+The last page, after A Self Reflection. For readers who want to try AI themselves: install VS Code, create a free Claude account, add the Claude Code extension, create a GitHub account and install GitHub Desktop, then take free Claude Academy courses. Sign in with a Google account where possible. Say plainly that Claude Code needs a paid Claude plan. Link to Anthropic's official CCA-F (Claude Certified Architect: Foundations) page and its certifications overview. Say that only Claude Partner Network members can take the exam for now, so it is a later goal. Link only to official sites, and warn readers to check that any certification comes from Anthropic itself. Ends with a first small lab.
 
 Figures in Chapters 2 to 5 are from 2024 to 2026 and will date. Review them every six months.
 
